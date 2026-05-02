@@ -1,7 +1,8 @@
-# prueba-backend — Automatización de Pruebas API con Karate
+# PRUEBA BACKEND - PLATZY FAKE STORE
 
-Proyecto de automatización de pruebas de API REST desarrollado con Karate DSL y JUnit 5, gestionado con Gradle. Cubre las operaciones principales de la API pública Platzi Fake Store API: Categorías, Usuarios, Productos y Filtros de Productos.
+Proyecto de automatización de pruebas de API REST.
 
+Cubre las operaciones principales de la API pública Platzi Fake Store API: Categorías, Usuarios, Productos y Filtros de Productos.
 
 ## Requisitos Previos
 
@@ -12,71 +13,20 @@ Proyecto de automatización de pruebas de API REST desarrollado con Karate DSL y
 | Conexión a Internet | — |
 
 
-## Estructura del Proyecto
-
-```
-prueba-backend/
-├── build.gradle                        # Configuración del proyecto y dependencias
-├── settings.gradle                     # Nombre del proyecto
-├── gradlew / gradlew.bat               # Gradle Wrapper (Linux/Mac y Windows)
-├── gradle/wrapper/
-│   └── gradle-wrapper.properties       # Versión de Gradle: 9.3.0
-└── src/
-    └── test/
-        ├── java/
-        │   └── runners/
-        │       └── TestRunner.java      # Punto de entrada de las pruebas (JUnit 5 + Karate)
-        └── resources/
-            ├── karate-config.js        # Configuración global (baseUrl)
-            ├── features/
-            │   ├── categorias/
-            │   │   └── categorias.feature
-            │   ├── usuarios/
-            │   │   └── usuarios.feature
-            │   ├── productos/
-            │   │   └── productos.feature
-            │   ├── filtroProductos/
-            │   │   └── filtroProductos.feature
-            │   └── helper/
-            │       ├── crearProducto.feature
-            │       └── crearUsuario.feature
-            ├── data/
-            │   ├── categoriasData.json
-            │   ├── productosData.json
-            │   ├── usuariosData.json
-            │   └── filtroProductosData.json
-            └── schemas/
-                ├── categoriasSchema.json
-                ├── productosSchema.json
-                ├── usuariosSchema.json
-                └── filtroProductosSchema.json
-```
-
 ## Configuración
 
 La URL base de la API se define en `src/test/resources/karate-config.js`:
 
-```
-function fn() {
-    return {
-        baseUrl: 'https://api.escuelajs.co/api/v1'
-    };
-}
-```
 
 ## Compilación
 
 El proyecto compila automáticamente al ejecutar las pruebas. Si se desea compilar de forma explícita:
 
-**Windows:**
 
-Estando en el directorio del proyecto
-
-```cmd
+```bash
 ./gradlew.bat compileTestJava
 ```
-
-> La primera ejecución descargará Gradle 9.3.0 y las dependencias de Maven Central.
+La primera ejecución descargará Gradle 9.3.0 y las dependencias de Maven Central.
 
 ## Ejecución de Pruebas
 
@@ -99,25 +49,32 @@ Al finalizar la ejecución, la consola mostrará un resumen con los escenarios p
 
 ## Generación de Reportes
 
-Los reportes se generan automáticamente al terminar la ejecución de las pruebas.
-
-#### Ruta de los reportes
-
-build/reports/karate-reports/karate-summary.html
+Los reportes se generan **automáticamente** al terminar la ejecución de las pruebas.
 
 ### Cómo abrir el reporte principal
 
-Después de ejecutar `./gradlew test`, abre el archivo en tu navegador
+Después de ejecutar `./gradlew test`, abre el archivo en tu navegador:
 
-#### Contenido del reporte
+```
+build/reports/karate-reports/karate-summary.html
+```
 
-**El reporte incluye:**
+Este reporte incluye: resumen de escenarios pasados/fallidos, detalle por feature, tiempos de ejecución y timeline.
 
-Resultado de ejecución (pass/fail)
-Detalle de cada escenario
-Requests y responses
-Evidencia de errores
+# Respuestas
 
+## a. ¿Cuáles fueron los principales desafíos? 
 
+Organizar la automatización de forma escalable, el manejo de datos dinámicos y adaptar las validaciones a respuestas variables de la API. También fue clave cubrir correctamente escenarios negativos. 
 
+## b. ¿Qué técnicas de pruebas se usaron y qué enfoque se le dio?
 
+Se usaron pruebas funcionales, positivas/negativas, data-driven y validación de esquemas. El enfoque fue la reutilización y claridad usando Karate + Gherkin. 
+
+## c. ¿Cómo gestionaste la validación de datos y estructura JSON?
+
+Se validó con schemas JSON para la estructura y con match / match contains para datos específicos, además de verificar status codes y consistencia de respuestas. 
+
+## d. ¿Qué aprendizajes obtuviste?
+
+Mejoré en diseño de pruebas API, uso de Karate, manejo de datos dinámicos y aplicación de buenas prácticas, además la capacidad de adaptación de las pruebas basada en las APIs. 

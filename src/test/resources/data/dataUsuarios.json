@@ -1,0 +1,8 @@
+{
+  "name": "UsuarioPrueba",
+  "password": "abc123456",
+  "email": "prueba",
+  "dominioEmail": "@mail.com",
+  "avatar": "https://picsum.photos/800",
+  "updateAvatar": "https://i.imgur.com/LDOO4Qs.jpg"
+}

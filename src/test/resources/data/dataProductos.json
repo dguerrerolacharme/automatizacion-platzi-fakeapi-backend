@@ -1,0 +1,7 @@
+{
+  "title": "ProductoQA",
+  "price": 100,
+  "description": "Producto creado por test",
+  "categoryId": 1,
+  "images": ["https://placehold.co/600x400"]
+}

@@ -1,0 +1,11 @@
+{
+  "producto": {
+    "id": "#number",
+    "title": "#string",
+    "price": "#number",
+    "description": "#string",
+    "images": "#[]",
+    "creationAt": "#string",
+    "updatedAt": "#string"
+  }
+}

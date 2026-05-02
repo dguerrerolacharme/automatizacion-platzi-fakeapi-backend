@@ -11,7 +11,7 @@ repositories {
 
 dependencies {
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
-    testImplementation 'com.intuit.karate-junit5:1.4.1'
+    testImplementation 'com.intuit.karate:karate-junit5:1.4.1'
 }
 
 test {

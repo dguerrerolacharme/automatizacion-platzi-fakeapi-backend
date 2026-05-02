@@ -15,8 +15,6 @@ Feature: Gestion de productos
 
   Scenario: Crear un producto
 
-    * def data = read('classpath:data/dataProductos.json')
-
     * def crear = call read('classpath:features/helper/crearProducto.feature') data
     * def response = crear.result
 

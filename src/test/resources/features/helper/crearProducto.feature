@@ -21,6 +21,5 @@ Feature: Helper crear producto
     When method POST
     Then status 201
     And match header Content-Type contains 'application/json'
-
     * def result = response
 

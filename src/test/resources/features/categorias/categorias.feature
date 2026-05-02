@@ -1,4 +1,4 @@
-Feature: Categorias
+Feature: Gestion de categorias
 
   Background:
     * url baseUrl

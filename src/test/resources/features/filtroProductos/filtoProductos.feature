@@ -1,4 +1,4 @@
-Feature: Filtrar productos
+Feature: Filtros de productos
 
   Background:
     * url baseUrl

@@ -24,10 +24,10 @@ Feature: Gestion de productos
 
   Scenario: Obtener un producto por ID
 
-    Given path 'products', 1
+    Given path 'products', 5
     When method GET
     Then status 200
-    And match response.id == 1
+    And match response.id == 5
     And match response contains schema.producto
 
   Scenario:  Actualizar un producto creado

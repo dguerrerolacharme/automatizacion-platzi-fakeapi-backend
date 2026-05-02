@@ -1,0 +1,8 @@
+{
+  "title": "productoqa",
+  "price": 25,
+  "categoryId": 2,
+  "priceMin": 100,
+  "priceMax": 200,
+  "invalidPrice": -100
+}
